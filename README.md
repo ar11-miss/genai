@@ -1,15 +1,3 @@
-# Neural Network Implementation from Scratch — Iris Flower Classification
-
-**Course:** Generative AI Lab
-**Department:** CSE (AIML)
-**Class:** T.Y. B.Tech
-**Assignment:** Practice Lab Neural Network 1
-
-**Student Name:** Amruta Sunil Kanase
-**PRN Number:** 202401110042
-
----
-
 ## Objective
 
 Implement a simple feedforward neural network **from scratch** in Python — without using any in-built deep learning libraries — covering the forward pass, backpropagation, and training via gradient descent.
@@ -58,12 +46,4 @@ The architecture flows **4 → 8 → 3**.
 
 | Metric | Value |
 |--------|-------|
-| Training Accuracy | *(fill in from notebook output)* |
-| Testing Accuracy | *(fill in from notebook output)* |
-
-## Declaration
-
-I, **Amruta Kanase**, confirm that the work submitted in this assignment is my own and has been completed following academic integrity guidelines.
-
-**GitHub Repository Link:** https://github.com/AmrutaKanse09/GenerativeAI-PracticeLab-Assignment1/tree/main
-**Signature:** Amruta Sunil Kanase
+| Training Accuracy | *(fill in from notebook output
